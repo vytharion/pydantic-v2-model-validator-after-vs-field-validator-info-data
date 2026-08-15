@@ -1,3 +1,4 @@
+from pydantic_validators_demo.api import app, create_app
 from pydantic_validators_demo.broken_field_order import MisorderedUserRegistration
 from pydantic_validators_demo.error_surfaces import (
     BANNED_USERNAMES,
@@ -18,4 +19,6 @@ __all__ = [
     "RobustUserRegistration",
     "TypedErrorRegistration",
     "UserRegistration",
+    "app",
+    "create_app",
 ]
